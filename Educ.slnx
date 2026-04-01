@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Educ/Educ.vcxproj" Id="1e3e90f8-353e-48f5-ba6b-e33a2a768521" />
+</Solution>
