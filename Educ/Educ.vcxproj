@@ -131,6 +131,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="map.h" />
+    <ClInclude Include="Queue.h" />
     <ClInclude Include="shared_ptr.h" />
     <ClInclude Include="Socket.h" />
     <ClInclude Include="String.h" />
